@@ -53,6 +53,7 @@ bpy.ops.object.light_add(type="SUN", location=(2, -3, 5))
 s = bpy.context.scene
 s.render.engine = "CYCLES"
 s.cycles.samples = 8
+s.cycles.use_denoising = False
 s.cycles.device = "CPU"
 s.render.resolution_x = 360
 s.render.resolution_y = 640
