@@ -96,7 +96,7 @@ def gawe(teks):
     if os.path.exists("/tmp/video.mp4"): os.remove("/tmp/video.mp4")
     h = subprocess.run(["blender","-b","--factory-startup","--python","/tmp/scene.py","--",teks],
                        capture_output=True, text=True, timeout=900)
-    if not os.path.exists("/tmp/video.mp4"): keur["error"] = h.stdout[-1500:] + h.stderr[-500:]
+    if not os.path.exists("/tmp/video.mp4")  or os.path.getsize("/tmp/video.mp4") < 10000: keur["error"] = h.stdout[-1500:] + h.stderr[-500:]
     keur["jalan"] = False
 
 @app.route("/")
