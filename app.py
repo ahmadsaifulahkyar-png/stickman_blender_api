@@ -84,7 +84,6 @@ s.render.engine = "BLENDER_WORKBENCH"
 s.display.shading.light = "FLAT"; s.display.shading.color_type = "MATERIAL"
 s.display.shading.background_type = "VIEWPORT"; s.display.shading.background_color = latar
 s.render.resolution_x, s.render.resolution_y, s.render.fps = 360, 640, 24
-s.render.image_settings.media_type = "VIDEO"
 s.render.image_settings.file_format = "FFMPEG"
 s.render.ffmpeg.format, s.render.ffmpeg.codec = "MPEG4", "H264"
 s.render.filepath = "/tmp/video.mp4"
