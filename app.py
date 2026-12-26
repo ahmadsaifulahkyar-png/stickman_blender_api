@@ -114,3 +114,7 @@ def hasil():
         return '<meta http-equiv="refresh" content="5">Keur ngarender keneh bro, antosan...'
     if keur["error"]: return jsonify({"error":keur["error"]}), 500
     return send_file("/tmp/video.mp4", mimetype="video/mp4")
+
+@app.route("/info")
+def info():
+    return jsonify({f: os.path.getsize("/tmp/"+f) for f in os.listdir("/tmp")})
